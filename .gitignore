@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / build artifacts
+node_modules/
+dist/
+build/
+
+# Challenge data and generated outputs
+data/
+support_issues/
+support_tickets/
+official_repo/
+artifacts/
+output.csv
+run_log.txt
+sample_log.txt
+sample_predictions.csv
+
+# Local/editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
